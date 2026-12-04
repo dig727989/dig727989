@@ -5,7 +5,7 @@
 **Estudiante de Desarrollo de Aplicaciones Multiplataforma (2º DAM)**  
 *Apasionado por el desarrollo móvil y backend, aprendiendo cada día a construir código limpio y funcional.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[tu-linkedin])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/denis-ignat-581457450)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[dignat102006@gmail.com])
 
 </div>
