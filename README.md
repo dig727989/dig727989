@@ -38,11 +38,3 @@ Actualmente estoy cursando el segundo año de **DAM**, centrado en afianzar las 
 
 ---
 
-### 📊 Actividad en GitHub
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=[tu-usuario]&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[tu-usuario]&layout=compact&langs_count=5&theme=tokyonight&hide_border=true"/>
-
-</div>
